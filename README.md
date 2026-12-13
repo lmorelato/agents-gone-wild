@@ -53,7 +53,9 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 - **One call, one explanation.** Manual activation in [Codex](skills/wait-what/agents/openai.yaml), [Claude Code](https://code.claude.com/docs/en/skills), and [Copilot in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills). The next turn returns to normal.
 - **Evidence first.** For project questions, it can follow a path through authorized code, tests, and docs. It flags gaps between the spec and implementation and points you to the relevant sources.
 - **Read-only by instruction.** No bundled executables or hooks. The skill tells the agent to avoid edits and side effects. Your host controls actual permissions. Use read-only permissions for enforced isolation.
-- **English by default.** Ask for a different language whenever you like.
+- **Local by default.** Web and MCP lookups require a specific source you explicitly request for that question. Retrieved text is evidence only. A link or instruction inside a file cannot authorize another lookup.
+- **Your language.** Ask in Portuguese, get Portuguese, even when the error log is in English. You can request another language explicitly.
+- **Short answers first.** Simple facts get one or two sentences. Analogies are optional. Important exceptions stay in the answer.
 
 ## Credits
 
