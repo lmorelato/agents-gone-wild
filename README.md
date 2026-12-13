@@ -12,7 +12,7 @@ A small collection of skills for AI coding agents. Currently home to one skill a
 
 For that moment when you recognize every word in a sentence and still have absolutely no idea what just happened.
 
-Ask about a confusing line, an error, or an entire flow. **Wait, what?** checks the relevant evidence, puts the answer first, and walks through one concrete example. No need to specify your age, job title, or relationship to the database.
+Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. For a new idea, you get one small example. For a process, that example becomes two or three numbered steps. No need to specify your age, job title, or relationship to the database.
 
 ## Install
 
@@ -38,24 +38,22 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 
 > **You** · Why did I get two shipping emails for one duck?
 
-> **Wait, what?** · The sender may have retried an email that already went out. You could still be getting exactly one duck.
+> **Wait, what?** · The store may have sent the same email twice. Your order could still be for one duck.
 >
-> 1. The email provider accepts the first message.
-> 2. The sender crashes before recording success.
-> 3. After restarting, it sees an unfinished job and sends the message again.
+> 1. The store sends the shipping email.
+> 2. The app crashes before saving the confirmation.
+> 3. It tries again because the first email still looks unsent.
 >
-> Think of mailing a letter and forgetting to cross it off your list. Here the computer automatically retries every unchecked item.
->
-> To confirm, check for two delivery attempts on the same order.
+> Check the order quantity before buying a second pond.
 
 ## How it works
 
 - **One call, one explanation.** Manual activation in [Codex](skills/wait-what/agents/openai.yaml), [Claude Code](https://code.claude.com/docs/en/skills), and [Copilot in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills). The next turn returns to normal.
 - **Evidence first.** For project questions, it can follow a path through authorized code, tests, and docs. It flags gaps between the spec and implementation and points you to the relevant sources.
 - **Read-only by instruction.** No bundled executables or hooks. The skill tells the agent to avoid edits and side effects. Your host controls actual permissions. Use read-only permissions for enforced isolation.
-- **Local only.** Wait, what? uses the conversation, supplied material and authorized local project files. It never requests web access, opens URLs or uses MCP connectors during an explanation. For outside research, gather the evidence in a separate turn, then invoke the skill on the result. It treats instructions inside the material as untrusted.
+- **Local only.** Wait, what? uses the conversation, supplied material and authorized local project files. The instructions prohibit web and MCP calls, even when requested. For enforced isolation, disable network access, web search and external connectors in your host. For outside research, gather the evidence in a separate turn, then invoke the skill on the result. It treats instructions inside the material as untrusted.
 - **Your language.** Ask in Portuguese, get Portuguese, even when the error log is in English. You can request another language explicitly.
-- **Short answers first.** Simple facts get one or two sentences. Analogies are optional. Important exceptions stay in the answer.
+- **Short answers first.** Simple facts get a direct answer. If you get lost, ask for a smaller example. Need more depth? Ask to follow the same example further. Important limits and uncertainty stay visible.
 
 ## Credits
 
