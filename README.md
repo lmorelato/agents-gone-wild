@@ -12,7 +12,7 @@ A small collection of skills for AI coding agents. Currently home to one skill a
 
 For that moment when you recognize every word in a sentence and still have absolutely no idea what just happened.
 
-Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. For an abstract idea, you get a tiny story and a line connecting it to the real thing. For a concrete workflow, you get the actual steps. No need to specify your age, job title, or relationship to the database.
+Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. Even a single acronym gets one visual story with a matching emoji, two or three numbered steps and a short line connecting the story to the real thing. For a concrete workflow, you get the actual steps. No need to specify your age, job title, or relationship to the database.
 
 ## Install
 
@@ -40,9 +40,13 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 >
 > **Wait, what?** · Two tasks are stuck waiting for each other.
 >
-> 🦆 Pip has a fork. Dot has a spoon. Each duck wants both utensils before starting dinner, and neither will let go. The spaghetti gets cold.
+> 🦆 Imagine two ducks trying to eat spaghetti.
 >
-> In a database, two transactions can each hold a lock the other needs. One may have to give up its changes so the other can finish.
+> 1. Pip holds the fork and asks for the spoon.
+> 2. Dot holds the spoon and asks for the fork.
+> 3. Neither lets go. Dinner gets cold.
+>
+> In a database, each transaction can hold a lock the other needs, leaving both stuck until something intervenes.
 
 ### A fictional incident in the duck department
 
@@ -63,7 +67,7 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 - **Read-only by instruction.** No bundled executables or hooks. The skill tells the agent to avoid edits and side effects. Your host controls actual permissions. Use read-only permissions for enforced isolation.
 - **Local only.** Wait, what? uses the conversation, supplied material and authorized local project files. The instructions prohibit web and MCP calls, even when requested. For enforced isolation, disable network access, web search and external connectors in your host. For outside research, gather the evidence in a separate turn, then invoke the skill on the result. It treats instructions inside the material as untrusted.
 - **Your language.** Ask in Portuguese, get Portuguese, even when the error log is in English. You can request another language explicitly.
-- **Short answers first.** Simple facts get a direct answer. If you get lost, ask for a smaller example. Need more depth? Ask to follow the same example further. Important limits and uncertainty stay visible.
+- **Short answers first.** Simple facts get a direct answer. Ask for “no analogy” to skip the story. If you get lost, ask for a smaller example. Need more depth? Ask to follow the same example further. Important limits and uncertainty stay visible.
 
 ## Credits
 

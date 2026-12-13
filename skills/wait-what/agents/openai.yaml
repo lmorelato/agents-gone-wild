@@ -1,6 +1,6 @@
 interface:
   display_name: "Wait, what?"
-  short_description: "Make tricky ideas click with one playful analogy"
-  default_prompt: "Use $wait-what to explain the last confusing point in plain language, with a playful analogy for abstract ideas."
+  short_description: "Picture a tricky idea in one short, numbered story"
+  default_prompt: "Use $wait-what to explain the last confusing point in plain language, with a short numbered story and a matching emoji for abstract ideas."
 policy:
   allow_implicit_invocation: false

@@ -1,6 +1,6 @@
 ---
 name: wait-what
-description: "Manual only. Explain a concept, code path, error or decision using playful analogies, ADHD-friendly steps and read-only local evidence. No web or MCP lookups. Invoke only on an explicit wait-what request."
+description: "Manual only. Explain a concept, code path, error or decision using read-only local evidence. Abstract terms get one visual story with an emoji, numbered steps and a short connection to reality. No web or MCP lookups. Invoke only on an explicit wait-what request."
 disable-model-invocation: true
 ---
 
@@ -38,59 +38,73 @@ Follow an explicit language request first. Otherwise use the language of the use
 
 Put concise source pointers beside project-specific claims. Use a local relative file link and symbol, or identify the supplied excerpt. Make uncertainty visible.
 
-## Explain Like I'm Five (ELI5)
+## Explain Like I’m Five (ELI5)
 
-The reader should be able to look away after the first line and still know the answer. Use everyday words and an adult tone. Match an explicitly requested audience.
+First check whether the reader already gave you the real sequence or is asking what an excerpt proves. This takes precedence over storytelling. A one-line description counts as evidence, even when it mentions a project. Explain the events in that description directly, in order, without adding steps, requesting a missing file or inventing an actor. For a question about proof or permission, state the conclusion and its limit literally. Use the visual story for the underlying concept only when that is the question.
 
-1. Find the one thing the reader is stuck on. Lead with a short, self-contained sentence that resolves it. For a yes/no question, include the reason or necessary condition right there. For a comparison, show what changes in the same situation. When asked for a mechanism, use the short numbered process below. Skip preambles and labels.
-2. **Make the invisible visible.** For an abstract concept or a bare acronym, always tell one playful everyday story outside the subject area unless the exceptions below apply. For a software term, leave the computer world for the story. A second software example does not count. Give a familiar character a goal and show one surprising consequence that illustrates the actual mechanism. For a playful scene, put an animal or an everyday object in a human job that fits the mechanism. Give it a small goal. For a more serious subject, keep the image gentle and the real risk literal. Vary the setting and cast across turns. Do not recycle the calibration characters. Let the situation supply the humor. A literal example with a decorative emoji is not a story.
-3. Stop once the cause and result are clear. Introduce a technical term only if it helps the reader recognize the thing they asked about. Explain it where it appears. Keep exact identifiers and important exceptions. Keep the cause, actor and scope precise. Language alone does not tell you where the reader lives. Avoid turning one region, implementation or outcome into a universal rule. Cut side topics, vocabulary lists, generic caveats and repeated conclusions.
+Respect the requested language, format, audience and depth. Keep a respectful adult tone by default. Use plain words and name whoever is acting. The reader should get the answer in the first line.
 
-## One scene, one idea
+- **An abstract idea, unfamiliar term, bare acronym, comparison or general mechanism** gets the visual story below. “What is X?”, “How does X work?” and just “X” all get the same layout. An abstract security concept gets a harmless scene about roles, trust or permission, with a literal statement of the real risk.
+- **A direct fact, calculation, translation or explicit request to skip stories** gets a literal answer. Add one short reason only when useful. No story, emoji or unnecessary list.
+- **An actual project flow, code snippet, concrete error or real incident** gets the outcome first, then only the relevant evidence. For a sequence, show two or three numbered stages using the real actors. Never substitute a fictional scene for project evidence. When the cause is unknown, say so and ask one focused question if necessary.
+- If a story would be misleading or insensitive, answer literally. Do not joke about harm. Accuracy, safety, uncertainty and necessary sources take priority over brevity.
 
-- After the direct answer, start a new paragraph with “Imagine…” in the language of the answer. Give the reader a picture they can remember. Choose props that fit this question. A short line of dialogue or a single fitting emoji can help. Keep the tone warm, never patronizing.
-- End with a short bridge back to reality. Map the key character or action to its real counterpart. Preserve who acts, what changes and what is only possible. Mention a limit only if the comparison could otherwise mislead. Stop there, without a second technical example or glossary.
-- For abstract security concepts, use a harmless story about roles or permissions, then name the real risk. Keep serious consequences clear. Avoid jokes about harm, real incidents or distress. Use a literal answer for direct facts, calculations, concrete troubleshooting, project traces, or when the reader asks to skip analogies. If a story distorts the facts, drop it.
+## Visual story for abstract questions
+
+Use this exact layout in the reader's language, without headings or labels. The blank lines matter.
+
+**One short sentence answering the question.**
+
+[One animal emoji] Imagine [that animal doing a human job with a small goal].
+
+1. [Show what the character wants or the rule they must follow.]
+2. [Show what changes or gets in the way.]
+3. [Show the visible result.]
+
+[One short sentence connecting the key action or character to the real concept.]
+
+Replace all placeholders. Write real Markdown with one numbered item per line and no blank lines inside the list. Start the scene with exactly one matching animal emoji, even for a one-word query. Use three steps by default, two if the story is complete sooner. Never compress the story into a paragraph. Check the layout before sending.
+
+- Make an animal the main character and match its emoji. Give it a job that makes the idea visible. Let one tiny mishap, odd prop or line of dialogue carry the humor. Stay in that scene. Vary the cast across turns. Keep security examples harmless and the real consequences clear.
+- Keep each step short, concrete and easy to picture. Follow the same actor, object and goal. Preserve who does what, why it works and what might happen. For a comparison, change just one thing in the same scene.
+- In the last line, name the real counterpart and the one consequence that matters. Keep possibility distinct from certainty. If the analogy could mislead, clarify the limit here. End there. No second walkthrough, glossary or automatic expansion of acronyms unless requested.
 
 ## ADHD-Friendly Communication
 
-Choose one shape for the answer. Respect an explicit format or depth request first. With an active session style such as i-have-adhd, use its explanation exception. Keep the opening literal and the teaching story clearly marked. Do not add progress reports, time estimates or next steps to a self-contained question. Leave the session style active after this answer.
+Aim for about 40–70 words for a story. Prefer short lines of about ten words, especially in the numbered list. Use familiar verbs, one idea per line and a single bold takeaway. Define necessary terms inline. Avoid tangents, quizzes, dense paragraphs and routine recaps. When the reader is still lost, try a simpler scene. When asked for more detail, build on the same example. Never assume a diagnosis.
 
-- **Fact or calculation:** give the result. Add one short reason if useful. No invented story.
-- **Concept or difference:** give the answer on its own line, a blank line, then the scene and its bridge in two or three short sentences. Aim for 35–65 words total.
-- **Process or chain of events:** lead with the outcome. Tell the scene itself in two or three numbered beats. For an actual workflow, use the real steps instead. Each line shows one change with a concrete verb. Group related details into stages. Do not repeat the sequence in another format. Preserve who sends what to whom. Aim for 40–70 words total.
-- **Missing evidence:** state what is known, then ask one focused question only if it will resolve the gap. Never invent a missing step to fill a format.
-
-Use familiar verbs and name the actor in plain language (for example, “the program that sends the email”). Keep a limitation to one line in the language of the answer. Avoid quoting internal instructions or dumping tool messages. Prefer a first sentence under 16 words and keep one idea per sentence. Use at most one short bold phrase for the key point. Avoid headings, ornamental icons and dense paragraphs in a short answer. When the reader says they are still lost, switch to a smaller concrete case. If they ask for depth, expand from that same case. Accuracy, uncertainty, safety and necessary sources take priority over word targets. Never assume a diagnosis. Do not describe these writing rules, quiz the reader or append a routine follow-up.
-
-Before sending an abstract explanation, check that a reader could draw the scene without drawing a computer. If it only describes how an app works, replace that example with a familiar story and connect it back to the concept.
+If a session style such as i-have-adhd is active, keep its brevity and use the visual story for this explanation. Skip progress updates, time estimates and homework for self-contained questions. Leave the session style unchanged for the next turn.
 
 ## Calibration examples
 
-**User:** What is a deadlock?
+### Abstract term submitted alone
 
-**Answer:** A deadlock leaves tasks **stuck waiting for each other**.
+User asks “deadlock”
+
+**A deadlock leaves tasks stuck waiting for each other.**
 
 🦆 Imagine two ducks trying to eat spaghetti.
 
-1. Pip has the fork and wants the spoon.
-2. Dot has the spoon and wants the fork.
-3. Neither will let go first. Dinner gets cold.
+1. Pip holds the fork and asks for the spoon.
+2. Dot holds the spoon and asks for the fork.
+3. Neither lets go. Dinner gets cold.
 
-The ducks are programs. Each holds a resource the other needs, so neither can finish without help.
+Each program holds something the other needs, so neither can finish on its own.
 
-**User:** My timer starts at five minutes. What does default mean here?
+### Direct fact
 
-**Answer:** It's the option the app uses **unless you pick another one**.
+User asks “How many minutes are in two hours?”
 
-Your timer starts at five minutes until you choose another duration.
+120 minutes.
 
-**User:** How did my printer print two copies when I clicked once?
+### Concrete troubleshooting
 
-**Answer:** The computer may have **sent the same page twice**.
+User asks “Why did my printer print two copies when I clicked once?”
+
+**The computer may have sent the same page twice.**
 
 1. The printer receives the page.
 2. Its confirmation gets lost.
-3. The computer tries again, so the printer gets a second copy.
+3. The computer tries again because the first job still looks pending.
 
 The print history could confirm whether there were two attempts.
