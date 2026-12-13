@@ -1,0 +1,60 @@
+![Agents Gone Wild — a startled robot and three rubber ducks](assets/banner.svg)
+
+# Agents Gone Wild
+
+A small collection of skills for AI coding agents. Currently home to one skill and three rubber ducks. The ducks have declined to document their responsibilities.
+
+[Install](#install) · [Try it](#try-it) · [How it works](#how-it-works) · [Read the skill](skills/wait-what/SKILL.md)
+
+## Wait, what?
+
+*Explain it like I'm five. Keep it ADHD-friendly. Verify it like an engineer.*
+
+For that moment when you recognize every word in a sentence and still have absolutely no idea what just happened.
+
+Ask about a confusing line, an error, or an entire flow. **Wait, what?** checks the relevant evidence, puts the answer first, and walks through one concrete example. No need to specify your age, job title, or relationship to the database.
+
+## Install
+
+Install globally for Codex, Claude Code, and GitHub Copilot with the [Skills CLI](https://github.com/vercel-labs/skills).
+
+```sh
+npx skills add lmorelato/agents-gone-wild --skill wait-what -a codex -a claude-code -a github-copilot -g
+```
+
+Keep just the `-a` options you need. Omit `-g` for a project installation.
+
+## Try it
+
+| Agent | Example |
+| --- | --- |
+| Codex | `$wait-what Why did this email go out twice?` |
+| Claude Code | `/wait-what How does login work in this repo?` |
+| GitHub Copilot in VS Code | `/wait-what What does this error actually mean?` |
+
+Already lost halfway through a conversation? Invoke the skill with no arguments. It picks up the selected material or the last substantive topic. If the subject is unclear, it asks one question.
+
+### A fictional incident in the duck department
+
+> **You** · Why did I get two shipping emails for one duck?
+
+> **Wait, what?** · The sender may have retried an email that already went out. You could still be getting exactly one duck.
+>
+> 1. The email provider accepts the first message.
+> 2. The sender crashes before recording success.
+> 3. After restarting, it sees an unfinished job and sends the message again.
+>
+> Think of mailing a letter and forgetting to cross it off your list. Here the computer automatically retries every unchecked item.
+>
+> To confirm, check for two delivery attempts on the same order.
+
+## How it works
+
+- **One call, one explanation.** Manual activation in [Codex](skills/wait-what/agents/openai.yaml), [Claude Code](https://code.claude.com/docs/en/skills), and [Copilot in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills). The next turn returns to normal.
+- **Evidence first.** For project questions, it can follow a path through authorized code, tests, and docs. It flags gaps between the spec and implementation and points you to the relevant sources.
+- **Read-only by instruction.** No bundled executables or hooks. The skill tells the agent to avoid edits and side effects. Your host controls actual permissions. Use read-only permissions for enforced isolation.
+- **English by default.** Ask for a different language whenever you like.
+
+## Credits
+
+Inspired by the bounded analogies in [Jongio's ELI5](https://github.com/jongio/skills/tree/main/skills/eli5), the reading patterns of [I Have ADHD](https://github.com/ayghri/i-have-adhd), and the worked examples in [Concept Explainer](https://github.com/JayRHa/agent-skills/tree/main/concept-explainer). No other skills required.

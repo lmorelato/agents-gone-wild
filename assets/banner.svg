@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+<title id="title">Agents Gone Wild. A startled robot surrounded by three rubber ducks.</title>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.6" fill="#35364d"/></pattern>
+<g id="duck" stroke="#18182a" stroke-width="5" stroke-linejoin="round">
+<path fill="#ffcd48" d="M0 40 Q28 54 48 38 A27 27 0 1 1 88 51 C100 111 0 102 0 40Z"/>
+<path fill="#ff754a" d="M88 30 L113 36 89 46Z"/><circle cx="76" cy="26" r="4" fill="#18182a"/>
+<path d="M24 59 Q41 85 61 59" fill="none"/></g></defs>
+<rect width="1200" height="320" rx="26" fill="#18182a"/><rect width="1200" height="320" rx="26" fill="url(#dots)"/>
+<g font-family="Verdana, sans-serif" font-weight="900" font-size="92">
+<text x="60" y="112" fill="#fff9ea">AGENTS</text>
+<text x="58" y="213" fill="#ceff5a">GONE WILD</text>
+<text x="66" y="272" font-family="monospace" font-size="25" fill="#f3dbff">The ducks are in charge now.</text></g>
+<g transform="rotate(-8 900 170)" stroke="#111123" stroke-width="9">
+<path stroke="#eeeaff" d="M898 109V55"/><circle cx="898" cy="50" r="19" fill="#ff7959"/>
+<rect x="751" y="95" width="303" height="167" rx="49" fill="#ab94ff"/>
+<rect x="780" y="121" width="245" height="115" rx="34" fill="#202038"/>
+<g fill="#fff9ea"><circle cx="845" cy="169" r="37"/><circle cx="948" cy="167" r="31"/></g>
+<circle cx="860" cy="161" r="7"/><circle cx="963" cy="158" r="6"/>
+<ellipse cx="899" cy="211" rx="12" ry="10" fill="#ff7959" stroke="none"/></g>
+<use href="#duck" transform="translate(663 199) rotate(9)"/><use href="#duck" transform="translate(1166 201) scale(-1.12 1.12)"/><use href="#duck" transform="translate(1023 6) scale(-.76 .76)"/>
+<text x="1070" y="127" fill="#ceff5a" font-family="monospace" font-weight="bold" font-size="80" transform="rotate(12 1070 127)">?!</text></svg>
