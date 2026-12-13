@@ -1,6 +1,6 @@
 interface:
   display_name: "Wait, what?"
-  short_description: "Trace the confusing bit and explain it in plain language"
-  default_prompt: "Use $wait-what to explain the last confusing point with one concrete example."
+  short_description: "Make tricky ideas click with one playful analogy"
+  default_prompt: "Use $wait-what to explain the last confusing point in plain language, with a playful analogy for abstract ideas."
 policy:
   allow_implicit_invocation: false

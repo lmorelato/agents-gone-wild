@@ -12,7 +12,7 @@ A small collection of skills for AI coding agents. Currently home to one skill a
 
 For that moment when you recognize every word in a sentence and still have absolutely no idea what just happened.
 
-Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. For a new idea, you get one small example. For a process, that example becomes two or three numbered steps. No need to specify your age, job title, or relationship to the database.
+Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. For an abstract idea, you get a tiny story and a line connecting it to the real thing. For a concrete workflow, you get the actual steps. No need to specify your age, job title, or relationship to the database.
 
 ## Install
 
@@ -33,6 +33,16 @@ Keep just the `-a` options you need. Omit `-g` for a project installation.
 | GitHub Copilot in VS Code | `/wait-what What does this error actually mean?` |
 
 Already lost halfway through a conversation? Invoke the skill with no arguments. It picks up the selected material or the last substantive topic. If the subject is unclear, it asks one question.
+
+### What happens when the ducks run the database?
+
+> **You** · What is a deadlock?
+>
+> **Wait, what?** · Two tasks are stuck waiting for each other.
+>
+> 🦆 Pip has a fork. Dot has a spoon. Each duck wants both utensils before starting dinner, and neither will let go. The spaghetti gets cold.
+>
+> In a database, two transactions can each hold a lock the other needs. One may have to give up its changes so the other can finish.
 
 ### A fictional incident in the duck department
 

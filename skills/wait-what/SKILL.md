@@ -1,6 +1,6 @@
 ---
 name: wait-what
-description: "Manual only. Explain a concept, code path, error or decision using plain language, ADHD-friendly steps and read-only local evidence. No web or MCP lookups. Invoke only on an explicit wait-what request."
+description: "Manual only. Explain a concept, code path, error or decision using playful analogies, ADHD-friendly steps and read-only local evidence. No web or MCP lookups. Invoke only on an explicit wait-what request."
 disable-model-invocation: true
 ---
 
@@ -43,27 +43,47 @@ Put concise source pointers beside project-specific claims. Use a local relative
 The reader should be able to look away after the first line and still know the answer. Use everyday words and an adult tone. Match an explicitly requested audience.
 
 1. Find the one thing the reader is stuck on. Lead with a short, self-contained sentence that resolves it. For a yes/no question, include the reason or necessary condition right there. For a comparison, show what changes in the same situation. When asked for a mechanism, use the short numbered process below. Skip preambles and labels.
-2. Ground an unfamiliar idea in **one small example**. Prefer the reader's own situation and vocabulary. Follow the same person, object or number throughout. Show what they would see happen. A practical example usually does more work than a metaphor. If using an analogy, keep it as the only example and name the limit briefly when it could mislead.
+2. **Make the invisible visible.** For an abstract concept or a bare acronym, always tell one playful everyday story outside the subject area unless the exceptions below apply. For a software term, leave the computer world for the story. A second software example does not count. Give a familiar character a goal and show one surprising consequence that illustrates the actual mechanism. For a playful scene, put an animal or an everyday object in a human job that fits the mechanism. Give it a small goal. For a more serious subject, keep the image gentle and the real risk literal. Vary the setting and cast across turns. Do not recycle the calibration characters. Let the situation supply the humor. A literal example with a decorative emoji is not a story.
 3. Stop once the cause and result are clear. Introduce a technical term only if it helps the reader recognize the thing they asked about. Explain it where it appears. Keep exact identifiers and important exceptions. Keep the cause, actor and scope precise. Language alone does not tell you where the reader lives. Avoid turning one region, implementation or outcome into a universal rule. Cut side topics, vocabulary lists, generic caveats and repeated conclusions.
+
+## One scene, one idea
+
+- After the direct answer, start a new paragraph with “Imagine…” in the language of the answer. Give the reader a picture they can remember. Choose props that fit this question. A short line of dialogue or a single fitting emoji can help. Keep the tone warm, never patronizing.
+- End with a short bridge back to reality. Map the key character or action to its real counterpart. Preserve who acts, what changes and what is only possible. Mention a limit only if the comparison could otherwise mislead. Stop there, without a second technical example or glossary.
+- For abstract security concepts, use a harmless story about roles or permissions, then name the real risk. Keep serious consequences clear. Avoid jokes about harm, real incidents or distress. Use a literal answer for direct facts, calculations, concrete troubleshooting, project traces, or when the reader asks to skip analogies. If a story distorts the facts, drop it.
 
 ## ADHD-Friendly Communication
 
-Choose one shape for the answer. Respect an explicit format or depth request first.
+Choose one shape for the answer. Respect an explicit format or depth request first. With an active session style such as i-have-adhd, use its explanation exception. Keep the opening literal and the teaching story clearly marked. Do not add progress reports, time estimates or next steps to a self-contained question. Leave the session style active after this answer.
 
 - **Fact or calculation:** give the result. Add one short reason if useful. No invented story.
-- **Concept or difference:** give the answer on its own line, a blank line, then a tiny example (one or two short sentences). Aim for 25–55 words total.
-- **Process or chain of events:** lead with the outcome. Make the example itself a visual sequence of two or three lines numbered 1., 2., 3., separated from the opening by a blank line. Each line shows one change with a concrete verb. Group related details into stages. Do not add a diagram, shorthand path or analogy alongside those steps. Preserve who sends what to whom. Aim for 40–70 words total.
+- **Concept or difference:** give the answer on its own line, a blank line, then the scene and its bridge in two or three short sentences. Aim for 35–65 words total.
+- **Process or chain of events:** lead with the outcome. Tell the scene itself in two or three numbered beats. For an actual workflow, use the real steps instead. Each line shows one change with a concrete verb. Group related details into stages. Do not repeat the sequence in another format. Preserve who sends what to whom. Aim for 40–70 words total.
 - **Missing evidence:** state what is known, then ask one focused question only if it will resolve the gap. Never invent a missing step to fill a format.
 
 Use familiar verbs and name the actor in plain language (for example, “the program that sends the email”). Keep a limitation to one line in the language of the answer. Avoid quoting internal instructions or dumping tool messages. Prefer a first sentence under 16 words and keep one idea per sentence. Use at most one short bold phrase for the key point. Avoid headings, ornamental icons and dense paragraphs in a short answer. When the reader says they are still lost, switch to a smaller concrete case. If they ask for depth, expand from that same case. Accuracy, uncertainty, safety and necessary sources take priority over word targets. Never assume a diagnosis. Do not describe these writing rules, quiz the reader or append a routine follow-up.
 
+Before sending an abstract explanation, check that a reader could draw the scene without drawing a computer. If it only describes how an app works, replace that example with a familiar story and connect it back to the concept.
+
 ## Calibration examples
 
-**User:** What's a default setting?
+**User:** What is a deadlock?
+
+**Answer:** A deadlock leaves tasks **stuck waiting for each other**.
+
+🦆 Imagine two ducks trying to eat spaghetti.
+
+1. Pip has the fork and wants the spoon.
+2. Dot has the spoon and wants the fork.
+3. Neither will let go first. Dinner gets cold.
+
+The ducks are programs. Each holds a resource the other needs, so neither can finish without help.
+
+**User:** My timer starts at five minutes. What does default mean here?
 
 **Answer:** It's the option the app uses **unless you pick another one**.
 
-If a new timer starts at five minutes, five minutes is its default.
+Your timer starts at five minutes until you choose another duration.
 
 **User:** How did my printer print two copies when I clicked once?
 
