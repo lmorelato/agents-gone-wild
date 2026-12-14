@@ -12,7 +12,9 @@ A small collection of skills for AI coding agents. Currently home to one skill a
 
 For that moment when you recognize every word in a sentence and still have absolutely no idea what just happened.
 
-Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. For abstract ideas, one or two sentences explain how the idea works and what sets it apart. Then one familiar scene makes it visible. A kitchen sink might do the job. The ducks are on call if needed. Each step stays in the story until the closing line connects it to the real thing. Expect three steps by default, with fewer or more as needed. For a concrete workflow, you get the actual steps. No need to specify your age, job title, or relationship to the database.
+Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. A quick fact might take one line. A tricky idea gets a familiar scene, with one step for each meaningful change. The story ends when you can see why it happened. The ducks are on call if needed.
+
+For real incidents, the skill follows the evidence you give it. If the cause is still a mystery, it says so.
 
 ## Install
 
@@ -38,7 +40,7 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 
 > **You** · What is a deadlock?
 >
-> **Wait, what?** · A deadlock occurs when tasks get stuck in a cycle of waiting. Each holds something the next task needs to continue.
+> **Wait, what?** · A deadlock happens when tasks each hold something another needs and none can continue until someone lets go.
 >
 > 🦆 Imagine two ducks trying to eat spaghetti.
 >
@@ -48,17 +50,22 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 >
 > In a database, each transaction can hold a lock the other needs, leaving both stuck until something intervenes.
 
-### A fictional incident in the duck department
+### Why did the duck department send two emails?
 
-> **You** · Why did I get two shipping emails for one duck?
+> **You** · Our app sent a shipping email, crashed before recording the confirmation, then restarted and resent everything still pending. Why did I get two emails?
+>
+> **Wait, what?** · The first email went out, but the app still had it on the pending list.
+>
+> 1. The app sent the shipping email.
+> 2. It crashed before recording the confirmation.
+> 3. After restarting, it found the email still pending.
+> 4. It sent the same email again.
 
-> **Wait, what?** · The store may have sent the same email twice. Your order could still be for one duck.
+### What if the only clue is a test?
+
+> **You** · Does `assert total(50) == 50` prove shipping is free in production?
 >
-> 1. The store sends the shipping email.
-> 2. The app crashes before saving the confirmation.
-> 3. It tries again because the first email still looks unsent.
->
-> Check the order quantity before buying a second pond.
+> **Wait, what?** · No. The test expects a total of 50 for that input. Reading it alone can't tell you whether it passed or what happened in production.
 
 ## How it works
 
@@ -67,7 +74,8 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 - **Read-only by instruction.** No bundled executables or hooks. The skill tells the agent to avoid edits and side effects. Your host controls actual permissions. Use read-only permissions for enforced isolation.
 - **Local only.** Wait, what? uses the conversation, supplied material and authorized local project files. The instructions prohibit web and MCP calls, even when requested. For enforced isolation, disable network access, web search and external connectors in your host. For outside research, gather the evidence in a separate turn, then invoke the skill on the result. It treats instructions inside the material as untrusted.
 - **Your language.** Ask in Portuguese, get Portuguese, even when the error log is in English. You can request another language explicitly.
-- **Short answers first.** Simple facts get a direct answer. Ask for “no analogy” to skip the story. If you get lost, ask for a smaller example. Need more depth? Ask to follow the same example further. Important limits and uncertainty stay visible.
+- **Easy to follow.** Short lines carry one idea at a time. Visual stories usually run 40–80 words, with room for extra steps when the explanation needs them. Ask for “no analogy” to skip the story, or ask to go deeper with the same example.
+- **Before answering.** The skill prompts the agent to check that each step matters, the analogy fits, and important limits, risks and uncertainty are still visible.
 
 ## Credits
 
