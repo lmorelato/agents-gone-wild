@@ -12,7 +12,7 @@ A small collection of skills for AI coding agents. Currently home to one skill a
 
 For that moment when you recognize every word in a sentence and still have absolutely no idea what just happened.
 
-Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. Even a single acronym gets one visual story with a matching emoji, two or three numbered steps and a short line connecting the story to the real thing. For a concrete workflow, you get the actual steps. No need to specify your age, job title, or relationship to the database.
+Ask about a confusing line, an error, or an entire flow. **Wait, what?** puts the answer first. For abstract ideas, one or two sentences explain how the idea works and what sets it apart. Then an animal acts it out in one scene. Each step stays in the story until the closing line connects it to the real thing. Expect three steps by default, with fewer or more as needed. For a concrete workflow, you get the actual steps. No need to specify your age, job title, or relationship to the database.
 
 ## Install
 
@@ -38,7 +38,7 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 
 > **You** · What is a deadlock?
 >
-> **Wait, what?** · Two tasks are stuck waiting for each other.
+> **Wait, what?** · A deadlock occurs when tasks get stuck in a cycle of waiting. Each holds something the next task needs to continue.
 >
 > 🦆 Imagine two ducks trying to eat spaghetti.
 >
