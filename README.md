@@ -40,15 +40,15 @@ Already lost halfway through a conversation? Invoke the skill with no arguments.
 
 > **You** · What is a deadlock?
 >
-> **Wait, what?** · A deadlock happens when tasks each hold something another needs and none can continue until someone lets go.
+> **Wait, what?** · A deadlock happens when tasks wait in a circle, each holding something the next one needs to continue.
 >
-> 🦆 Imagine two ducks trying to eat spaghetti.
+> 🦆 Imagine two ducks sharing one fork and one spoon. Each needs both to eat spaghetti.
 >
-> 1. Pip holds the fork and asks for the spoon.
-> 2. Dot holds the spoon and asks for the fork.
+> 1. Pip grabs the fork and waits for the spoon.
+> 2. Dot grabs the spoon and waits for the fork.
 > 3. Neither lets go. Dinner gets cold.
 >
-> In a database, each transaction can hold a lock the other needs, leaving both stuck until something intervenes.
+> Like the ducks, two programs can each lock one file and wait forever for the other.
 
 ### Why did the duck department send two emails?
 
